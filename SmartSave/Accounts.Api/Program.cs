@@ -15,7 +15,11 @@ builder.Services.AddDbContext<AccountsDb>(options =>
 builder.Services.AddHealthChecks();
 builder.Services.AddSmartSaveJwt(builder.Configuration);
 var app = builder.Build();
-
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AccountsDb>();
+    db.Database.EnsureCreated();
+}
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
