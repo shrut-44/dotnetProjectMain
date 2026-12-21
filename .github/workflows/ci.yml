@@ -52,8 +52,8 @@ jobs:
 
       - name: Restore & Build
         run: |
-          dotnet restore SmartSave.sln
-          dotnet build SmartSave.sln --configuration Release --no-restore
+          dotnet restore SmartSave/SmartSave.sln
+          dotnet build SmartSave/SmartSave.sln --configuration Release --no-restore
 
       # Start everything, wait until it is up, test, all in ONE step so the
       # background processes stay alive for the test.
