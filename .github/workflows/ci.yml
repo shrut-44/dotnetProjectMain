@@ -18,6 +18,11 @@ jobs:
     name: Backend (build + smoke test)
     runs-on: ubuntu-latest
 
+    # The solution and all project folders are inside SmartSave/
+    defaults:
+      run:
+        working-directory: SmartSave
+
     services:
       mssql:
         image: mcr.microsoft.com/mssql/server:2022-latest
@@ -52,8 +57,8 @@ jobs:
 
       - name: Restore & Build
         run: |
-          dotnet restore SmartSave/SmartSave.sln
-          dotnet build SmartSave/SmartSave.sln --configuration Release --no-restore
+          dotnet restore SmartSave.sln
+          dotnet build SmartSave.sln --configuration Release --no-restore
 
       # Start everything, wait until it is up, test, all in ONE step so the
       # background processes stay alive for the test.
