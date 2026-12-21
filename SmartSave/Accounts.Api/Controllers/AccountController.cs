@@ -39,7 +39,8 @@ namespace Accounts.Api.Controllers
 
         public async Task<ActionResult<Account>> Get(int id)
         {
-            var acc = await db.Accounts.FirstOrDefaultAsync(a => a.Id == id);
+            var userId = User.UserId();
+            var acc = await db.Accounts.FirstOrDefaultAsync(a => a.Id == id && a.UserId == userId);
             return acc is null ? NotFound("No Account Found") : Ok(acc);
         }
 
