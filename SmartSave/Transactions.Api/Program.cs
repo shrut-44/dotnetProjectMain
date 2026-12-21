@@ -12,12 +12,12 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<TransactionsDb>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("Db")));
-builder.Services.AddHttpClient("AccountsApi", c =>
+builder.Services.AddHttpClient<AccountsClient>(c =>
 {
     c.BaseAddress = new Uri(builder.Configuration["AccountsApi:BaseUrl"]!);
     c.Timeout = TimeSpan.FromSeconds(2);
 });
-builder.Services.AddHttpClient("NotificationsApi", c =>
+builder.Services.AddHttpClient<NotificationsClient>(c =>
 {
     c.BaseAddress = new Uri(builder.Configuration["NotificationsApi:BaseUrl"]!);
     c.Timeout = TimeSpan.FromSeconds(2);
