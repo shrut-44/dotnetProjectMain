@@ -1,0 +1,135 @@
+name: SmartSave CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  # ------------------------------------------------------------------
+  # Backend: build all 8 projects, start the 6 services + Gateway against
+  # a real SQL Server, then run an end-to-end smoke test through the Gateway.
+  # ------------------------------------------------------------------
+  backend:
+    name: Backend (build + smoke test)
+    runs-on: ubuntu-latest
+
+    services:
+      mssql:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env:
+          ACCEPT_EULA: "Y"
+          # Throwaway password for a container that only lives during this job.
+          MSSQL_SA_PASSWORD: "Ci_Passw0rd!2026"
+        ports:
+          - 1433:1433
+        options: >-
+          --health-cmd "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P Ci_Passw0rd!2026 -C -Q 'SELECT 1'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      ASPNETCORE_ENVIRONMENT: Development
+      SA_PASSWORD: "Ci_Passw0rd!2026"
+      # The SAME 3 JWT values for every service, set here instead of appsettings.json.
+      Jwt__Key: "ci-only-throwaway-key-0123456789-abcdefghijklmnopqrstuvwxyz"
+      Jwt__Issuer: "SmartSave.Auth"
+      Jwt__Audience: "SmartSave"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore & Build
+        run: |
+          dotnet restore SmartSave.sln
+          dotnet build SmartSave.sln --configuration Release --no-restore
+
+      # Start everything, wait until it is up, test, all in ONE step so the
+      # background processes stay alive for the test.
+      - name: Start services & run smoke test
+        run: |
+          mkdir -p logs
+
+          # start <project folder> <port> <database name>
+          # No EF migrations in this project: each service creates its own
+          # database with EnsureCreated() on first start.
+          start() {
+            local cs="Server=localhost,1433;Database=$3;User Id=sa;Password=$SA_PASSWORD;TrustServerCertificate=True"
+            env "ConnectionStrings__Db=$cs" \
+              dotnet run --project "$1" --no-build --no-launch-profile --configuration Release --urls "http://localhost:$2" \
+              > "logs/$1.log" 2>&1 &
+          }
+
+          # Folder names must match YOUR solution. Ports must match appsettings.
+          start Auth.Api         6081 SmartSaveAuthDb
+          start Accounts.Api     6082 SmartSaveAccountsDb
+          start Transactions.Api 6083 SmartSaveTransactionsDb
+          start SavingGoals.Api  6084 SmartSaveGoalsDb
+          start Loans.Api        6085 SmartSaveLoansDb
+          start Notifications    6086 SmartSaveNotificationsDb
+          start Gateway          6080 none   # the Gateway has no database
+
+          # Wait until every service answers (instead of a blind sleep).
+          for port in 6081 6082 6083 6084 6085 6086; do
+            curl -sf --retry 40 --retry-delay 2 --retry-connrefused \
+              "http://localhost:$port/openapi/v1.json" > /dev/null
+          done
+
+          GW=http://localhost:6080
+          JSON='Content-Type: application/json'
+
+          echo "1) Admin logs in through the Gateway (Gateway -> Auth, JWT is created)"
+          ADMIN=$(curl -sf --retry 30 --retry-delay 2 --retry-connrefused \
+            -H "$JSON" -d '{"email":"admin@smartsave.com","password":"Admin@123"}' \
+            "$GW/api/auth/login" | jq -r .token)
+          test -n "$ADMIN" && test "$ADMIN" != "null"
+
+          echo "2) Admin-only endpoint works with the token (JWT + role check)"
+          curl -sf -H "Authorization: Bearer $ADMIN" "$GW/api/auth/users" > /dev/null
+
+          echo "3) A call without a token is stopped at the Gateway (401)"
+          code=$(curl -s -o /dev/null -w "%{http_code}" "$GW/api/accounts/my")
+          test "$code" = "401"
+
+          echo "4) A browser may not POST to notifications (405)"
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Authorization: Bearer $ADMIN" \
+            -H "$JSON" -d '{"userId":1,"message":"fake"}' "$GW/api/notifications")
+          test "$code" = "405"
+
+          echo "5) Customer flow: register -> open account -> deposit (Gateway -> Transactions -> Accounts)"
+          TOKEN=$(curl -sf -H "$JSON" \
+            -d '{"name":"CI User","email":"ci@test.com","password":"Passw0rd!"}' \
+            "$GW/api/auth/register" | jq -r .token)
+          curl -sf -X POST -H "Authorization: Bearer $TOKEN" "$GW/api/accounts/open" > /dev/null
+          curl -sf -X POST -H "Authorization: Bearer $TOKEN" -H "$JSON" \
+            -d '{"amount":1000}' "$GW/api/transactions/deposit" > /dev/null
+
+          echo "6) The balance is really 1000"
+          curl -sf -H "Authorization: Bearer $TOKEN" "$GW/api/accounts/my" | jq -e '.balance == 1000' > /dev/null
+
+          echo "7) A customer must NOT reach Service-only endpoints (403)"
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Authorization: Bearer $TOKEN" \
+            -H "$JSON" -d '{"amount":500}' "http://localhost:6082/api/accounts/SS00000000/credit")
+          test "$code" = "403"
+
+          echo "All smoke tests passed."
+
+      - name: Show service logs (only on failure)
+        if: failure()
+        run: |
+          for f in logs/*.log; do
+            echo "::group::$f"
+            cat "$f"
+            echo "::endgroup::"
+          done
