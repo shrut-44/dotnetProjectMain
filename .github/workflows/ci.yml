@@ -139,6 +139,124 @@ jobs:
             -H "$JSON" -d '{"amount":500}' "http://localhost:6082/api/accounts/SS00000000/credit")
           test "$code" = "403"
 
+          # expect <status pattern> <description> <curl args...>
+          expect() {
+            local want=$1 name=$2; shift 2
+            local got=$(curl -s -o resp.txt -w "%{http_code}" "$@")
+            if [[ $got == $want ]]; then
+              echo "PASS ($got) $name"
+            else
+              echo "FAIL (got $got, wanted $want) $name"
+              sed -E 's/eyJ[A-Za-z0-9._-]+/<token>/g' resp.txt | head -n 20
+              exit 1
+            fi
+          }
+          AUTH="Authorization: Bearer $TOKEN"
+          ADM="Authorization: Bearer $ADMIN"
+
+          # has <jq condition> <description> : checks the body of the last expect call
+          has() {
+            if jq -e "$1" resp.txt > /dev/null; then echo "PASS $2"; else echo "FAIL $2"; cat resp.txt; exit 1; fi
+          }
+          # balance <token> <amount> <description>
+          balance() {
+            expect 200 "$3" -H "Authorization: Bearer $1" "$GW/api/accounts/my"
+            has ".balance == $2" "balance is $2"
+          }
+
+          echo "8) Login and register rules"
+          expect '4??' "wrong password is rejected" -H "$JSON" -d '{"email":"ci@test.com","password":"Wrong@123"}' "$GW/api/auth/login"
+          expect '4??' "duplicate email is rejected" -H "$JSON" -d '{"name":"CI User","email":"ci@test.com","password":"Passw0rd!"}' "$GW/api/auth/register"
+
+          echo "9) Gateway blocks missing or broken tokens"
+          for path in transactions/deposit goals loans notifications; do
+            expect 401 "no token on /api/$path" "$GW/api/$path"
+          done
+          expect 401 "invalid token" -H "Authorization: Bearer not-a-real-token" "$GW/api/accounts/my"
+
+          echo "10) Account rules and roles"
+          expect 400 "second account is rejected" -X POST -H "$AUTH" "$GW/api/accounts/open"
+          expect 403 "admin cannot open an account" -X POST -H "$ADM" "$GW/api/accounts/open"
+          expect 403 "customer cannot list all accounts" -H "$AUTH" "$GW/api/accounts"
+          expect 200 "admin can list all accounts" -H "$ADM" "$GW/api/accounts"
+          expect 403 "customer cannot use by-user" -H "$AUTH" "$GW/api/accounts/by-user/2"
+          expect 403 "customer cannot debit" -X POST -H "$AUTH" -H "$JSON" -d '{"amount":1}' "$GW/api/accounts/SS00000000/debit"
+
+          echo "11) Transactions: withdraw, invalid amounts and roles"
+          T="$GW/api/transactions"
+          expect 200 "withdraw 200" -H "$AUTH" -H "$JSON" -d '{"amount":200}' "$T/withdraw"
+          expect 400 "cannot overdraw" -H "$AUTH" -H "$JSON" -d '{"amount":5000}' "$T/withdraw"
+          expect 400 "zero deposit rejected" -H "$AUTH" -H "$JSON" -d '{"amount":0}' "$T/deposit"
+          expect 400 "negative withdraw rejected" -H "$AUTH" -H "$JSON" -d '{"amount":-50}' "$T/withdraw"
+          expect 403 "admin cannot deposit" -H "$ADM" -H "$JSON" -d '{"amount":10}' "$T/deposit"
+          expect 403 "customer cannot use system moves" -H "$AUTH" -H "$JSON" -d '{"userId":2,"direction":"credit","amount":500,"type":"Hack","note":"x"}' "$T/system"
+          balance "$TOKEN" 800 "balance after withdraw"
+
+          echo "12) Transfers and history"
+          OTHER=$(curl -sf -H "$JSON" -d '{"name":"Other User","email":"other@test.com","password":"Passw0rd!"}' "$GW/api/auth/register" | jq -r .token)
+          B="Authorization: Bearer $OTHER"
+          expect 200 "second customer opens account" -X POST -H "$B" "$GW/api/accounts/open"
+          TO=$(jq -r .accountNumber resp.txt)
+          MINE=$(curl -sf -H "$AUTH" "$GW/api/accounts/my" | jq -r .accountNumber)
+          expect 200 "transfer 100" -H "$AUTH" -H "$JSON" -d "{\"toAccountNumber\":\"$TO\",\"amount\":100}" "$T/transfer"
+          expect 404 "unknown account" -H "$AUTH" -H "$JSON" -d '{"toAccountNumber":"SS00000000","amount":10}' "$T/transfer"
+          expect 400 "transfer to self" -H "$AUTH" -H "$JSON" -d "{\"toAccountNumber\":\"$MINE\",\"amount\":10}" "$T/transfer"
+          expect 400 "transfer above balance" -H "$AUTH" -H "$JSON" -d "{\"toAccountNumber\":\"$TO\",\"amount\":99999}" "$T/transfer"
+          balance "$TOKEN" 700 "sender after transfer"
+          balance "$OTHER" 100 "receiver after transfer"
+          expect 200 "my history" -H "$AUTH" "$T/my"
+          has '.[0].type == "TransferOut" and .[0].amount == -100' "sender history"
+          expect 200 "receiver history" -H "$B" "$T/my"
+          has 'length == 1 and .[0].type == "TransferIn"' "receiver sees only own rows"
+          expect 200 "admin sees all transactions" -H "$ADM" "$T"
+          expect 403 "customer cannot see all" -H "$AUTH" "$T"
+
+          echo "13) Saving goals"
+          G="$GW/api/goals"
+          expect 400 "goal needs a target" -H "$AUTH" -H "$JSON" -d '{"name":"Bad","targetAmount":0,"autoSaveAmount":0}' "$G"
+          expect 403 "admin has no goals" -H "$ADM" "$G/my"
+          expect 200 "create goal" -H "$AUTH" -H "$JSON" -d '{"name":"Laptop","targetAmount":500,"autoSaveAmount":100}' "$G"
+          GID=$(jq -r .id resp.txt)
+          expect 200 "add 200" -H "$AUTH" -H "$JSON" -d '{"amount":200}' "$G/$GID/add"
+          has '.savedAmount == 200' "saved 200"
+          expect 200 "auto-save" -X POST -H "$AUTH" "$G/auto-save"
+          balance "$TOKEN" 400 "after add and auto-save"
+          expect 200 "add more than needed" -H "$AUTH" -H "$JSON" -d '{"amount":1000}' "$G/$GID/add"
+          has '.savedAmount == 500 and .isCompleted' "stops at the target"
+          expect 400 "completed goal takes no money" -H "$AUTH" -H "$JSON" -d '{"amount":10}' "$G/$GID/add"
+          expect 404 "other customer cannot add" -H "$B" -H "$JSON" -d '{"amount":10}' "$G/$GID/add"
+          expect 404 "other customer cannot close" -X DELETE -H "$B" "$G/$GID"
+          expect 204 "close goal" -X DELETE -H "$AUTH" "$G/$GID"
+          balance "$TOKEN" 700 "money returned"
+
+          echo "14) Loans"
+          L="$GW/api/loans"
+          expect 400 "amount too small" -H "$AUTH" -H "$JSON" -d '{"amount":500,"months":12,"purpose":"x"}' "$L"
+          expect 400 "term too short" -H "$AUTH" -H "$JSON" -d '{"amount":5000,"months":2,"purpose":"x"}' "$L"
+          expect 200 "apply" -H "$AUTH" -H "$JSON" -d '{"amount":12000,"months":12,"purpose":"Bike"}' "$L"
+          has '.status == "Pending" and .emi == 1100' "pending, EMI 1100"
+          LID=$(jq -r .id resp.txt)
+          expect 403 "customer cannot approve" -X POST -H "$AUTH" "$L/$LID/approve"
+          expect 403 "customer cannot list all loans" -H "$AUTH" "$L"
+          expect 200 "admin lists pending loans" -H "$ADM" "$L?status=Pending"
+          expect 200 "admin approves" -X POST -H "$ADM" "$L/$LID/approve"
+          has '.status == "Approved"' "approved"
+          expect 400 "cannot approve twice" -X POST -H "$ADM" "$L/$LID/approve"
+          balance "$TOKEN" 12700 "loan credited once"
+          expect 200 "apply again" -H "$AUTH" -H "$JSON" -d '{"amount":5000,"months":6,"purpose":"Trip"}' "$L"
+          LID2=$(jq -r .id resp.txt)
+          expect 200 "admin rejects" -X POST -H "$ADM" "$L/$LID2/reject"
+          expect 400 "rejected loan cannot be approved" -X POST -H "$ADM" "$L/$LID2/approve"
+          expect 404 "unknown loan" -X POST -H "$ADM" "$L/9999/approve"
+          balance "$TOKEN" 12700 "rejected loan adds nothing"
+          expect 200 "my loans" -H "$AUTH" "$L/my"
+          has 'length == 2' "two loans listed"
+
+          echo "15) A customer cannot read another customer's account"
+          ID=$(curl -sf -H "$AUTH" "$GW/api/accounts/my" | jq -r .id)
+          expect 200 "owner can read own account" -H "$AUTH" "$GW/api/accounts/$ID"
+          expect 404 "other customer is refused" -H "$B" "$GW/api/accounts/$ID"
+
           echo "All smoke tests passed."
 
       - name: Show service logs (only on failure)
