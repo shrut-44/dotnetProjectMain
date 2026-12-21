@@ -113,12 +113,23 @@ jobs:
           test "$code" = "405"
 
           echo "5) Customer flow: register -> open account -> deposit (Gateway -> Transactions -> Accounts)"
-          TOKEN=$(curl -sf -H "$JSON" \
-            -d '{"name":"CI User","email":"ci@test.com","password":"Passw0rd!"}' \
-            "$GW/api/auth/register" | jq -r .token)
-          curl -sf -X POST -H "Authorization: Bearer $TOKEN" "$GW/api/accounts/open" > /dev/null
-          curl -sf -X POST -H "Authorization: Bearer $TOKEN" -H "$JSON" \
-            -d '{"amount":1000}' "$GW/api/transactions/deposit" > /dev/null
+          post() {
+            code=$(curl -s -o body.txt -w "%{http_code}" -X POST "$@")
+            echo "HTTP $code"
+            # hide the JWT in the public log
+            sed -E 's/eyJ[A-Za-z0-9._-]+/<token>/g' body.txt; echo
+            [[ $code == 2* ]]
+          }
+
+          echo "-- register"
+          post -H "$JSON" -d '{"name":"CI User","email":"ci@test.com","password":"Passw0rd!"}' "$GW/api/auth/register"
+          TOKEN=$(jq -r .token body.txt)
+
+          echo "-- open account"
+          post -H "Authorization: Bearer $TOKEN" "$GW/api/accounts/open"
+
+          echo "-- deposit"
+          post -H "Authorization: Bearer $TOKEN" -H "$JSON" -d '{"amount":1000}' "$GW/api/transactions/deposit"
 
           echo "6) The balance is really 1000"
           curl -sf -H "Authorization: Bearer $TOKEN" "$GW/api/accounts/my" | jq -e '.balance == 1000' > /dev/null
