@@ -1,0 +1,962 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\notifications.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\notifications.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\gateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|solutionrelative:gateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\loans.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\loans.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\gateway\\gateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|solutionrelative:gateway\\gateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\auth.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\auth.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\savinggoals.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\savinggoals.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\controllers\\savinggoalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\controllers\\savinggoalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|solutionrelative:gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F35F3F20-75E4-4160-B18F-567F2DAF264C}|Gateway\\Gateway.csproj|solutionrelative:gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\data\\loansdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\data\\loansdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\clients\\transactionsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\clients\\transactionsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\loans.api\\clients\\notificationsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CF698E9-C020-4D78-A8EE-A611122D506C}|Loans.Api\\Loans.Api.csproj|solutionrelative:loans.api\\clients\\notificationsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\clients\\accountsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\clients\\accountsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\clients\\notificationsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\clients\\notificationsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\savinggoals.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\savinggoals.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\models\\savinggoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\models\\savinggoal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\clients\\transactionsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\clients\\transactionsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\savinggoals.api\\data\\savinggoalsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{192F6E97-F914-4565-9D04-D0CFAFE1EBF6}|SavingGoals.Api\\SavingGoals.Api.csproj|solutionrelative:savinggoals.api\\data\\savinggoalsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\transactions.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\transactions.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\accounts.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\accounts.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\accounts.api\\data\\accountsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD4849B-5EE4-4C9E-B0A9-6A91C6F35494}|Accounts.Api\\Accounts.Api.csproj|solutionrelative:accounts.api\\data\\accountsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\data\\authdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\data\\authdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\shared\\jwtsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|solutionrelative:shared\\jwtsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\shared\\servicetoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|solutionrelative:shared\\servicetoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1000CBE-D057-4334-8CC5-F4418B105B69}|Shared\\Shared.csproj|solutionrelative:shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\auth.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B74238-6C65-49F0-A46E-E60DE7869163}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\notifications\\data\\notificationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48EB0B-351C-4780-B716-4080EC5A7BD2}|Notifications\\Notifications.csproj|solutionrelative:notifications\\data\\notificationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|c:\\users\\shrut\\onedrive\\desktop\\smartsave\\smartsave\\transactions.api\\data\\transactionsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9BD880-06C3-4227-91E4-90140CE2A5F5}|Transactions.Api\\Transactions.Api.csproj|solutionrelative:transactions.api\\data\\transactionsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Gateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Gateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:22:17.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Loans.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Loans.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:22:38.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Notifications\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Notifications\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:23:58.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Notifications.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Notifications.csproj",
+              "RelativeDocumentMoniker": "Notifications\\Notifications.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Notifications.csproj",
+              "RelativeToolTip": "Notifications\\Notifications.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:50:31.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SavingGoals.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:23:07.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Transactions.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Transactions.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:23:42.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Auth.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Auth.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:21:46.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Accounts.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Accounts.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:18:22.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Accounts.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\appsettings.json",
+              "RelativeToolTip": "Accounts.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:10:40.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Loans.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\appsettings.json",
+              "RelativeToolTip": "Loans.Api\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:11:11.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Program.cs",
+              "RelativeToolTip": "Loans.Api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:22:25.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Models\\Transaction.cs",
+              "RelativeToolTip": "Transactions.Api\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:56:48.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Loans.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Loans.Api.csproj",
+              "RelativeDocumentMoniker": "Loans.Api\\Loans.Api.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Loans.Api.csproj",
+              "RelativeToolTip": "Loans.Api\\Loans.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:50:11.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Gateway.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Gateway.csproj",
+              "RelativeDocumentMoniker": "Gateway\\Gateway.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Gateway.csproj",
+              "RelativeToolTip": "Gateway\\Gateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:32:56.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Auth.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Auth.Api.csproj",
+              "RelativeDocumentMoniker": "Auth.Api\\Auth.Api.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Auth.Api.csproj",
+              "RelativeToolTip": "Auth.Api\\Auth.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:54:10.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Transactions.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\appsettings.json",
+              "RelativeToolTip": "Transactions.Api\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:12:03.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\appsettings.json",
+              "RelativeToolTip": "SavingGoals.Api\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:11:44.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SavingGoals.Api.http",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\SavingGoals.Api.http",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\SavingGoals.Api.http",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\SavingGoals.Api.http",
+              "RelativeToolTip": "SavingGoals.Api\\SavingGoals.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-21T04:34:31.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SavingGoalsController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Controllers\\SavingGoalsController.cs",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Controllers\\SavingGoalsController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Controllers\\SavingGoalsController.cs",
+              "RelativeToolTip": "SavingGoals.Api\\Controllers\\SavingGoalsController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:07:10.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Program.cs",
+              "RelativeToolTip": "Transactions.Api\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:24:32.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Program.cs",
+              "RelativeToolTip": "SavingGoals.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:07:32.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Program.cs",
+              "RelativeDocumentMoniker": "Notifications\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Program.cs",
+              "RelativeToolTip": "Notifications\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:41:21.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\appsettings.json",
+              "RelativeDocumentMoniker": "Gateway\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\appsettings.json",
+              "RelativeToolTip": "Gateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:18:12.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Auth.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\appsettings.json",
+              "RelativeToolTip": "Auth.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:10:57.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Program.cs",
+              "RelativeDocumentMoniker": "Gateway\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Gateway\\Program.cs",
+              "RelativeToolTip": "Gateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:25:38.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Accounts.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Program.cs",
+              "RelativeToolTip": "Accounts.Api\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:25:22.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Program.cs",
+              "RelativeToolTip": "Auth.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:27:45.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Models\\Loan.cs",
+              "RelativeToolTip": "Loans.Api\\Models\\Loan.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:52:20.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoansDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Data\\LoansDb.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Data\\LoansDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Data\\LoansDb.cs",
+              "RelativeToolTip": "Loans.Api\\Data\\LoansDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:52:08.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Controllers\\LoansController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "Loans.Api\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T10:36:16.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TransactionsClient.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Clients\\TransactionsClient.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Clients\\TransactionsClient.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Clients\\TransactionsClient.cs",
+              "RelativeToolTip": "Loans.Api\\Clients\\TransactionsClient.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:16:42.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NotificationsClient.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Clients\\NotificationsClient.cs",
+              "RelativeDocumentMoniker": "Loans.Api\\Clients\\NotificationsClient.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Loans.Api\\Clients\\NotificationsClient.cs",
+              "RelativeToolTip": "Loans.Api\\Clients\\NotificationsClient.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:16:02.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "Transactions.Api\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAiwBQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:51:39.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AccountsClient.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Clients\\AccountsClient.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Clients\\AccountsClient.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Clients\\AccountsClient.cs",
+              "RelativeToolTip": "Transactions.Api\\Clients\\AccountsClient.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowBoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:23:42.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SavingGoals.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\SavingGoals.Api.csproj",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\SavingGoals.Api.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\SavingGoals.Api.csproj",
+              "RelativeToolTip": "SavingGoals.Api\\SavingGoals.Api.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:50:37.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NotificationsClient.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Clients\\NotificationsClient.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Clients\\NotificationsClient.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Clients\\NotificationsClient.cs",
+              "RelativeToolTip": "Transactions.Api\\Clients\\NotificationsClient.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:15:05.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SavingGoal.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Models\\SavingGoal.cs",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Models\\SavingGoal.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Models\\SavingGoal.cs",
+              "RelativeToolTip": "SavingGoals.Api\\Models\\SavingGoal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:56:14.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TransactionsClient.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Clients\\TransactionsClient.cs",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Clients\\TransactionsClient.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Clients\\TransactionsClient.cs",
+              "RelativeToolTip": "SavingGoals.Api\\Clients\\TransactionsClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T04:13:14.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SavingGoalsDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Data\\SavingGoalsDb.cs",
+              "RelativeDocumentMoniker": "SavingGoals.Api\\Data\\SavingGoalsDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\SavingGoals.Api\\Data\\SavingGoalsDb.cs",
+              "RelativeToolTip": "SavingGoals.Api\\Data\\SavingGoalsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:55:59.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Transactions.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Transactions.Api.csproj",
+              "RelativeDocumentMoniker": "Transactions.Api\\Transactions.Api.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Transactions.Api.csproj",
+              "RelativeToolTip": "Transactions.Api\\Transactions.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:50:52.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Accounts.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Accounts.Api.csproj",
+              "RelativeDocumentMoniker": "Accounts.Api\\Accounts.Api.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Accounts.Api.csproj",
+              "RelativeToolTip": "Accounts.Api\\Accounts.Api.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T06:32:23.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Accounts.Api\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Accounts.Api\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwGQAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:49:11.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Accounts.Api\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Models\\Account.cs",
+              "RelativeToolTip": "Accounts.Api\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:47:32.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AccountsDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Data\\AccountsDb.cs",
+              "RelativeDocumentMoniker": "Accounts.Api\\Data\\AccountsDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Accounts.Api\\Data\\AccountsDb.cs",
+              "RelativeToolTip": "Accounts.Api\\Data\\AccountsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:47:53.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "Notifications\\Controllers\\NotificationsController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "Notifications\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:49:39.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Auth.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:37:54.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "Notifications\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Models\\Notification.cs",
+              "RelativeToolTip": "Notifications\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:55:15.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Services\\TokenService.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T09:28:25.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AuthDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Data\\AuthDb.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Data\\AuthDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Data\\AuthDb.cs",
+              "RelativeToolTip": "Auth.Api\\Data\\AuthDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:51:36.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "JwtSetup.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\JwtSetup.cs",
+              "RelativeDocumentMoniker": "Shared\\JwtSetup.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\JwtSetup.cs",
+              "RelativeToolTip": "Shared\\JwtSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:32:57.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ServiceToken.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\ServiceToken.cs",
+              "RelativeDocumentMoniker": "Shared\\ServiceToken.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\ServiceToken.cs",
+              "RelativeToolTip": "Shared\\ServiceToken.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:33:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\Shared.csproj",
+              "RelativeDocumentMoniker": "Shared\\Shared.csproj",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Shared\\Shared.csproj",
+              "RelativeToolTip": "Shared\\Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T07:32:35.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\appsettings.json",
+              "RelativeDocumentMoniker": "Notifications\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\appsettings.json",
+              "RelativeToolTip": "Notifications\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T07:11:25.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Auth.Api\\Models\\User.cs",
+              "RelativeToolTip": "Auth.Api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:51:24.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "NotificationsDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Data\\NotificationsDb.cs",
+              "RelativeDocumentMoniker": "Notifications\\Data\\NotificationsDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Notifications\\Data\\NotificationsDb.cs",
+              "RelativeToolTip": "Notifications\\Data\\NotificationsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:55:03.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TransactionsDb.cs",
+              "DocumentMoniker": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Data\\TransactionsDb.cs",
+              "RelativeDocumentMoniker": "Transactions.Api\\Data\\TransactionsDb.cs",
+              "ToolTip": "C:\\Users\\Shrut\\OneDrive\\Desktop\\SmartSave\\SmartSave\\Transactions.Api\\Data\\TransactionsDb.cs",
+              "RelativeToolTip": "Transactions.Api\\Data\\TransactionsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:56:34.205Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

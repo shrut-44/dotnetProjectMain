@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "All",
+    "RelativePath": "api/transactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "Deposit",
+    "RelativePath": "api/transactions/deposit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Transactions.Api.Models.MoneyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "My",
+    "RelativePath": "api/transactions/my",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "SystemMove",
+    "RelativePath": "api/transactions/system",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Transactions.Api.Models.SystemMoveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "Transfer",
+    "RelativePath": "api/transactions/transfer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Transactions.Api.Models.TransferRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Transactions.Api.Controllers.TransactionsController",
+    "Method": "Withdraw",
+    "RelativePath": "api/transactions/withdraw",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Transactions.Api.Models.MoneyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

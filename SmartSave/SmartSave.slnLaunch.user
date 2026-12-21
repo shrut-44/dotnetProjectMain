@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Auth.Api\\Auth.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Accounts.Api\\Accounts.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Transactions.Api\\Transactions.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Loans.Api\\Loans.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SavingGoals.Api\\SavingGoals.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Notifications\\Notifications.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Gateway\\Gateway.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

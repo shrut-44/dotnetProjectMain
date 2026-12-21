@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "SavingsGoals.Api.Controllers.SavingGoalsController",
+    "Method": "Create",
+    "RelativePath": "api/goals",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "SavingGoals.Api.Models.CreateGoalRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SavingsGoals.Api.Controllers.SavingGoalsController",
+    "Method": "Close",
+    "RelativePath": "api/goals/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SavingsGoals.Api.Controllers.SavingGoalsController",
+    "Method": "Add",
+    "RelativePath": "api/goals/{id}/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "SavingGoals.Api.Models.AddMoneyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SavingsGoals.Api.Controllers.SavingGoalsController",
+    "Method": "AutoSave",
+    "RelativePath": "api/goals/auto-save",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SavingsGoals.Api.Controllers.SavingGoalsController",
+    "Method": "My",
+    "RelativePath": "api/goals/my",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

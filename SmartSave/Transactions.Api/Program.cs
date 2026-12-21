@@ -1,0 +1,40 @@
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
+using Scalar.AspNetCore;
+using Transactions.Api.Data;
+using Shared;
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+
+builder.Services.AddControllers();
+// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+builder.Services.AddOpenApi();
+builder.Services.AddDbContext<TransactionsDb>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("Db")));
+builder.Services.AddHttpClient("AccountsApi", c =>
+{
+    c.BaseAddress = new Uri(builder.Configuration["AccountsApi:BaseUrl"]!);
+    c.Timeout = TimeSpan.FromSeconds(2);
+});
+builder.Services.AddHttpClient("NotificationsApi", c =>
+{
+    c.BaseAddress = new Uri(builder.Configuration["NotificationsApi:BaseUrl"]!);
+    c.Timeout = TimeSpan.FromSeconds(2);
+});
+builder.Services.AddSmartSaveJwt(builder.Configuration);
+builder.Services.AddHealthChecks();
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+}
+
+app.MapScalarApiReference();
+app.UseAuthentication();
+app.UseAuthorization();
+app.MapControllers();
+app.MapHealthChecks("/health");
+app.Run();
