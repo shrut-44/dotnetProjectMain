@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Scalar.AspNetCore;
 using Transactions.Api.Data;
+using Transactions.Api.Clients;
 using Shared;
 var builder = WebApplication.CreateBuilder(args);
 
