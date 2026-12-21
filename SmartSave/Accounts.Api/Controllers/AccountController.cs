@@ -9,13 +9,13 @@ using System.Drawing.Printing;
 namespace Accounts.Api.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/accounts")]
     [Authorize]
     public class AccountController(
         AccountsDb db,
         ILogger<AccountController> logger) : ControllerBase
     {
-        [HttpPost]
+        [HttpPost("open")]
         [Authorize(Roles = "Customer")]
         public async Task<IActionResult> Open()
         {
@@ -105,6 +105,16 @@ namespace Accounts.Api.Controllers
             account.Balance += change;
             await db.SaveChangesAsync();                      // SQL: UPDATE Accounts SET Balance = @p WHERE Id = @id
             return Ok(account);
+        }
+
+                // GET /api/accounts/my
+        [HttpGet("my")]
+        [Authorize(Roles = "Customer")]
+        public async Task<ActionResult<Account>> My()
+        {
+            var userId = User.UserId();
+            var acc = await db.Accounts.FirstOrDefaultAsync(a => a.UserId == userId);
+            return acc is null ? NotFound("No Account Found") : Ok(acc);
         }
     }
 }
