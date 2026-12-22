@@ -3,10 +3,10 @@ name: SmartSave UI CI
 on:
   push:
     branches: [ "main" ]
-    paths: [ "smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
+    paths: [ "SmartSave/smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
   pull_request:
     branches: [ "main" ]
-    paths: [ "smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
+    paths: [ "SmartSave/smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
 
 permissions:
   contents: read
@@ -18,7 +18,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: smartsave-ui
+        working-directory: SmartSave/smartsave-ui
 
     steps:
       - name: Checkout repository
@@ -29,8 +29,8 @@ jobs:
         with:
           node-version: '22'
           # Caching needs package-lock.json, so it switches on once you commit one.
-          cache: ${{ hashFiles('smartsave-ui/package-lock.json') != '' && 'npm' || '' }}
-          cache-dependency-path: smartsave-ui/package-lock.json
+          cache: ${{ hashFiles('SmartSave/smartsave-ui/package-lock.json') != '' && 'npm' || '' }}
+          cache-dependency-path: SmartSave/smartsave-ui/package-lock.json
 
       - name: Install dependencies
         run: |
@@ -43,5 +43,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: smartsave-ui-dist
-          path: smartsave-ui/dist
+          path: SmartSave/smartsave-ui/dist
           retention-days: 7
