@@ -1,18 +1,8 @@
 [
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
-    "Method": "Open",
-    "RelativePath": "api/Account",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "GetAll",
-    "RelativePath": "api/Account",
+    "RelativePath": "api/accounts",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -53,7 +43,7 @@
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "Get",
-    "RelativePath": "api/Account/{id}",
+    "RelativePath": "api/accounts/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -79,7 +69,7 @@
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "Credit",
-    "RelativePath": "api/Account/{number}/credit",
+    "RelativePath": "api/accounts/{number}/credit",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -100,7 +90,7 @@
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "Debit",
-    "RelativePath": "api/Account/{number}/debit",
+    "RelativePath": "api/accounts/{number}/debit",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -121,7 +111,7 @@
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "ByNumber",
-    "RelativePath": "api/Account/by-number/{number}",
+    "RelativePath": "api/accounts/by-number/{number}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -137,7 +127,7 @@
   {
     "ContainingType": "Accounts.Api.Controllers.AccountController",
     "Method": "ByUser",
-    "RelativePath": "api/Account/by-user/{userId}",
+    "RelativePath": "api/accounts/by-user/{userId}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -148,6 +138,36 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Accounts.Api.Controllers.AccountController",
+    "Method": "My",
+    "RelativePath": "api/accounts/my",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Accounts.Api.Models.Account",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Accounts.Api.Controllers.AccountController",
+    "Method": "Open",
+    "RelativePath": "api/accounts/open",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   }
 ]

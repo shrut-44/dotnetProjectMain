@@ -1,0 +1,16 @@
+{"version":1,"projects":{"ui":{"projectType":"application","root":"","sourceRoot":"src","architect":{
+"build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","styles":["src/styles.css"]}},
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "options": {
+    "buildTarget": "ui:build",
+    "proxyConfig": "proxy.conf.json"
+  }
+}
+}
+}
+},
+"cli": {
+"analytics": "1fc3132f-88d5-44f6-9b42-ff1661068be8"
+}
+}

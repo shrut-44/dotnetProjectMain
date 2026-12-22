@@ -49,6 +49,22 @@
   },
   {
     "ContainingType": "Loans.Api.Controllers.LoansController",
+    "Method": "PayOff",
+    "RelativePath": "api/loans/{id}/payoff",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Loans.Api.Controllers.LoansController",
     "Method": "Reject",
     "RelativePath": "api/loans/{id}/reject",
     "HttpMethod": "POST",

@@ -68,14 +68,29 @@ public class LoansController(LoansDb db, TransactionsClient transactions, Notifi
     {
         var loan = await db.Loans.FindAsync(id);
         if (loan is null) return NotFound("Loan not found.");
-        if (loan.Status != "Pending") return BadRequest("Only a Pending loan can be approved.");
 
-        // 1) money first
+        var claimed = await db.Loans
+            .Where(l => l.Id == id && l.Status == "Pending")
+            .ExecuteUpdateAsync(s => s.SetProperty(l => l.Status, "Approving"));
+        if (claimed == 0) return BadRequest("Only a Pending loan can be approved.");
+
         var error = await transactions.MoveAsync(loan.UserId, "credit", loan.Amount, "LoanCredit", $"Loan #{loan.Id} ({loan.Purpose})");
-        if (error is not null) return BadRequest(error);
+        if (error is not null)
+        {
+            await db.Loans.Where(l => l.Id == id)
+                .ExecuteUpdateAsync(s => s.SetProperty(l => l.Status, "Pending"));
+            return BadRequest(error);
+        }
 
-        // 2) then the status
         loan.Status = "Approved";
+        loan.ApprovedAt = DateTime.UtcNow;
+        loan.Installments = Enumerable.Range(1, loan.Months)
+            .Select(n => new LoadInstallments
+            {
+                MonthNumber = n,
+                Amount = loan.Emi,
+                DueDate = DateTime.UtcNow.AddMonths(n)
+            }).ToList();
         await db.SaveChangesAsync();
         await alerts.SendAsync(loan.UserId, $"🎉 Loan #{loan.Id} approved! EMI ₹{loan.Emi:N2} for {loan.Months} months.");
         return Ok(loan);
@@ -94,5 +109,43 @@ public class LoansController(LoansDb db, TransactionsClient transactions, Notifi
         await db.SaveChangesAsync();
         await alerts.SendAsync(loan.UserId, $"Loan #{loan.Id} for ₹{loan.Amount:N2} was rejected.");
         return Ok(loan);
+    }
+
+    [HttpPost("{id:int}/payoff")]
+    [Authorize(Roles = "Customer")]
+
+    public async Task<IActionResult> PayOff(int id)
+    {
+        var userId = User.UserId();
+        var loan = await db.Loans.Include(l => l.Installments)
+            .FirstOrDefaultAsync(l => l.Id == id && l.UserId == userId);
+        if (loan is null) return NotFound("Loan not found.");
+
+        var unpaid = loan.Installments.Where(i => i.PaidAt == null).ToList();
+        if (unpaid.Count == 0) return BadRequest("Nothing left to pay.");
+        var now = DateTime.UtcNow;
+        var principalPerMonth = loan.Amount / loan.Months;
+        var due = Math.Round(
+            unpaid.Sum(i => i.DueDate <= now ? i.Amount : principalPerMonth), 2);
+
+        // Lock the loan so two requests can't both charge it
+        var locked = await db.Loans
+            .Where(l => l.Id == id && l.Status == "Approved")
+            .ExecuteUpdateAsync(s => s.SetProperty(l => l.Status, "Closing"));
+        if (locked == 0) return BadRequest("Only an Approved loan can be paid off.");
+
+        var error = await transactions.MoveAsync(userId, "debit", due, "LoanRepayment", $"Loan #{id} payoff");
+        if (error is not null)
+        {
+            await db.Loans.Where(l => l.Id == id)
+                .ExecuteUpdateAsync(s => s.SetProperty(l => l.Status, "Approved"));
+            return BadRequest(error);
+        }
+
+        foreach (var i in unpaid) i.PaidAt = DateTime.UtcNow;
+        loan.Status = "Closed";
+        await db.SaveChangesAsync();
+        await alerts.SendAsync(userId, $"Loan #{id} is fully paid.");
+        return Ok(new { loan.Id, loan.Status, paid = due });
     }
 }

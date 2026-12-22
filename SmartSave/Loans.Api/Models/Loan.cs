@@ -9,10 +9,13 @@ public class Loan
     public int Months { get; set; }
     public string Purpose { get; set; } = "";
     [Precision(18, 2)] public decimal Emi { get; set; }       // monthly payment
-    public string Status { get; set; } = "Pending";           // Pending, Approved, Rejected
+    public string Status { get; set; } = "Pending";// Pending, Approved, Rejected
+    public DateTime? ApprovedAt { get; set; }
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    public List<LoadInstallments> Installments { get; set; } = new();
 
     public const decimal YearlyRate = 0.10m;
+ 
     public static decimal CalcEmi(decimal amount, int months) =>
         Math.Round((amount + amount * YearlyRate * months / 12) / months, 2);
 }
