@@ -1,0 +1,47 @@
+name: SmartSave UI CI
+
+on:
+  push:
+    branches: [ "main" ]
+    paths: [ "smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
+  pull_request:
+    branches: [ "main" ]
+    paths: [ "smartsave-ui/**", ".github/workflows/ui-ci.yml" ]
+
+permissions:
+  contents: read
+
+jobs:
+  ui:
+    name: UI (install + build)
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: smartsave-ui
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          # Caching needs package-lock.json, so it switches on once you commit one.
+          cache: ${{ hashFiles('smartsave-ui/package-lock.json') != '' && 'npm' || '' }}
+          cache-dependency-path: smartsave-ui/package-lock.json
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: Build
+        run: npx ng build
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: smartsave-ui-dist
+          path: smartsave-ui/dist
+          retention-days: 7
