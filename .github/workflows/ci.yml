@@ -245,7 +245,7 @@ jobs:
           expect 200 "admin lists pending loans" -H "$ADM" "$L?status=Pending"
           expect 200 "admin approves" -X POST -H "$ADM" "$L/$LID/approve"
           has '.status == "Approved"' "approved"
-          has '.installments | length == 12 and all(.installments[]; .amount == 1100 and .paidAt == null)' "12 unpaid installments of 1100"
+          has '(.installments | length) == 12 and all(.installments[]; .amount == 1100 and .paidAt == null)' "12 unpaid installments of 1100"
           expect 400 "cannot approve twice" -X POST -H "$ADM" "$L/$LID/approve"
           balance "$TOKEN" 12700 "loan credited once"
           expect 200 "apply again" -H "$AUTH" -H "$JSON" -d '{"amount":5000,"months":6,"purpose":"Trip"}' "$L"
