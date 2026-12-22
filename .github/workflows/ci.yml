@@ -217,6 +217,10 @@ jobs:
           expect 403 "admin has no goals" -H "$ADM" "$G/my"
           expect 200 "create goal" -H "$AUTH" -H "$JSON" -d '{"name":"Laptop","targetAmount":500,"autoSaveAmount":100}' "$G"
           GID=$(jq -r .id resp.txt)
+          expect 200 "my goals" -H "$AUTH" "$G/my"
+          has 'length == 1' "one goal listed"
+          expect 200 "other customer goals" -H "$B" "$G/my"
+          has 'length == 0' "sees no one else’s goals"
           expect 200 "add 200" -H "$AUTH" -H "$JSON" -d '{"amount":200}' "$G/$GID/add"
           has '.savedAmount == 200' "saved 200"
           expect 200 "auto-save" -X POST -H "$AUTH" "$G/auto-save"
@@ -241,6 +245,7 @@ jobs:
           expect 200 "admin lists pending loans" -H "$ADM" "$L?status=Pending"
           expect 200 "admin approves" -X POST -H "$ADM" "$L/$LID/approve"
           has '.status == "Approved"' "approved"
+          has '.installments | length == 12 and all(.installments[]; .amount == 1100 and .paidAt == null)' "12 unpaid installments of 1100"
           expect 400 "cannot approve twice" -X POST -H "$ADM" "$L/$LID/approve"
           balance "$TOKEN" 12700 "loan credited once"
           expect 200 "apply again" -H "$AUTH" -H "$JSON" -d '{"amount":5000,"months":6,"purpose":"Trip"}' "$L"
@@ -252,11 +257,32 @@ jobs:
           expect 200 "my loans" -H "$AUTH" "$L/my"
           has 'length == 2' "two loans listed"
 
+          echo "14b) EMI is worked out by the server (10% flat yearly interest)"
+          emi() {  # emi <amount> <months> <expected emi>
+            expect 200 "apply $1 for $2 months" -H "$AUTH" -H "$JSON" -d "{\"amount\":$1,\"months\":$2,\"purpose\":\"EMI check\"}" "$L"
+            has ".emi == $3" "EMI is $3"
+          }
+          emi 1000 3 341.67
+          emi 60000 24 3000
+          emi 500000 60 12500
+
+          echo "14c) Early payoff skips future interest"
+          expect 200 "pay off the approved loan" -X POST -H "$AUTH" "$L/$LID/payoff"
+          has '.paid == 12000 and .status == "Closed"' "paid 12000, not 13200"
+          balance "$TOKEN" 700 "balance after payoff"
+          expect 400 "cannot pay off twice" -X POST -H "$AUTH" "$L/$LID/payoff"
+          expect 404 "other customer cannot pay it off" -X POST -H "$B" "$L/$LID/payoff"
+
           echo "15) A customer cannot read another customer's account"
           ID=$(curl -sf -H "$AUTH" "$GW/api/accounts/my" | jq -r .id)
           expect 200 "owner can read own account" -H "$AUTH" "$GW/api/accounts/$ID"
           expect 404 "other customer is refused" -H "$B" "$GW/api/accounts/$ID"
 
+          echo "16) Health checks"
+          for port in 6081 6082 6083 6084 6085 6086; do
+            expect 200 "health on $port" "http://localhost:$port/health"
+          done
+          
           echo "All smoke tests passed."
 
       - name: Show service logs (only on failure)
